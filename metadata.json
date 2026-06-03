@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS AI Agent Marketplace",
+  "description": "A premium marketplace to discover, buy, and deploy ready-made AI agent templates, intelligent workflows, and automation solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
